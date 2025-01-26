@@ -1,27 +1,40 @@
-# MainActivity.kt
-## Information
-This is the activity loaded at the start of the application. It doesn't display anything in itself and is more like a state machine between pages than a page itself.
+# Documentation
 
-## Responsibility
-- Manage the navigation between the windows.
+## MainActivity.kt
 
-# Color.kt
-## Information
-This is just something you call to get your color right in different pages
+### Information
+- The initial activity loaded when the application starts.
+- Functions as a state machine, handling navigation between pages instead of acting as a displayable page.
 
-## Responsibility
-- Contain the color values of the color used in the app.
+### Responsibility
+- Manage navigation between app windows.
 
-# Theme.kt
-## Information
-This apply the colors based on the theme chose (dark and light) it also check the android theme and chose the right theme base on it
+---
 
-## Responsibility
-- Apply the right colors as primary secondary and tertiary in the app everywhere
+## Color.kt
 
-# Type.kt
-## Information
-Similar to theme. Apply the right typography based on the user configuration to give some accessibility to the app
+### Information
+- A utility for retrieving consistent color values across different pages of the app.
 
-## Responsibility
-- Apply the right typography everywhere in the app
+### Responsibility
+- Define and provide color values used throughout the app.
+
+---
+
+## Theme.kt
+
+### Information
+- Applies color themes (dark or light) based on the user's selected theme or the system's Android theme.
+
+### Responsibility
+- Set primary, secondary, and tertiary colors globally in the app.
+
+---
+
+## Type.kt
+
+### Information
+- Manages typography settings for the app, ensuring accessibility and consistency based on user configuration.
+
+### Responsibility
+- Apply appropriate typography across the app.

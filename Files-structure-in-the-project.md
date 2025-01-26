@@ -2,60 +2,60 @@
 ## MainActivity.kt
 
 ### Information
-- The initial activity loaded when the application starts.
-- Functions as a state machine, handling navigation between pages instead of acting as a displayable page.
-- As the `MobileprojectTheme`, so every page is affected by it.
+- L'activité initiale chargée lors du démarrage de l'application.
+- Fonctionne comme une machine d'état, gérant la navigation entre les pages au lieu de servir de page affichable.
+- Comme le `MobileprojectTheme`, chaque page est affectée par ce thème.
 
-### Responsibility
-- Manage navigation between app windows.
-- Apply the theme to every pages.
+### Responsabilité
+- Gérer la navigation entre les fenêtres de l'application.
+- Appliquer le thème à chaque page.
 
 ---
 ## RoutineFormPage.kt
 
 ### Information
-- TODO
+- À faire
 
-### Responsibility
-- TODO
+### Responsabilité
+- À faire
 
 ---
 
 ## RoutineListPage.kt
 
 ### Information
-- TODO
+- À faire
 
-### Responsibility
-- TODO
+### Responsabilité
+- À faire
 
 ---
 
-# Secondary
+# Secondaire
 ## Color.kt
 
 ### Information
-- A utility for retrieving consistent color values across different pages of the app.
+- Un utilitaire pour récupérer des valeurs de couleurs cohérentes à travers les différentes pages de l'application.
 
-### Responsibility
-- Define and provide color values used throughout the app.
+### Responsabilité
+- Définir et fournir les valeurs de couleurs utilisées dans toute l'application.
 
 ---
 
 ## Theme.kt
 
 ### Information
-- Applies color themes (dark or light) based on the user's selected theme or the system's Android theme.
+- Applique des thèmes de couleurs (sombre ou clair) en fonction du thème sélectionné par l'utilisateur ou du thème système Android.
 
-### Responsibility
-- Set primary, secondary, and tertiary colors globally in the app.
+### Responsabilité
+- Définir les couleurs primaires, secondaires et tertiaires globalement dans l'application.
 
 ---
 
 ## Type.kt
 
 ### Information
-- Manages typography settings for the app, ensuring accessibility and consistency based on user configuration.
+- Gère les paramètres de typographie pour l'application, assurant l'accessibilité et la cohérence en fonction de la configuration de l'utilisateur.
 
-### Responsibility
-- Apply appropriate typography across the app.
+### Responsabilité
+- Appliquer une typographie appropriée dans toute l'application.

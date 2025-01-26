@@ -1,3 +1,4 @@
+# Principal
 ## MainActivity.kt
 
 ### Information
@@ -11,6 +12,7 @@
 
 ---
 
+# Secondary
 ## Color.kt
 
 ### Information

@@ -3,6 +3,7 @@
 ### Information
 - The initial activity loaded when the application starts.
 - Functions as a state machine, handling navigation between pages instead of acting as a displayable page.
+- As the MobileprojectTheme, so everypage is affected by it.
 
 ### Responsibility
 - Manage navigation between app windows.

@@ -7,6 +7,7 @@
 
 ### Responsibility
 - Manage navigation between app windows.
+- Apply the theme to every pages.
 
 ---
 

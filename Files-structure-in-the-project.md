@@ -11,6 +11,25 @@
 - Apply the theme to every pages.
 
 ---
+## RoutineFormPage.kt
+
+### Information
+- TODO
+
+### Responsibility
+- TODO
+
+---
+
+## RoutineListPage.kt
+
+### Information
+- TODO
+
+### Responsibility
+- TODO
+
+---
 
 # Secondary
 ## Color.kt

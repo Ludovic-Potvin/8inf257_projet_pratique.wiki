@@ -1,5 +1,3 @@
-# Files
-
 ## MainActivity.kt
 
 ### Information

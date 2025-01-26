@@ -1,11 +1,8 @@
 # Main activity
-Information
---
+## Information
 
-Responsibility
---
+## Responsibility
 - Manage the navigation between the windows.
 
-Contains
---
-    - 
+##Contains
+ 

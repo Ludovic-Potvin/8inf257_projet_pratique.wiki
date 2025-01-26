@@ -4,5 +4,5 @@
 ## Responsibility
 - Manage the navigation between the windows.
 
-##Contains
+## Contains
  
